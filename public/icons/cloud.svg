@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Cloud"><title>Cloud</title><defs>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#FFE591"/><stop offset="1" stop-color="#FFB643"/></linearGradient>
+<linearGradient id="cloud" x2="0" y2="1"><stop stop-color="#F5F8FC"/><stop offset="1" stop-color="#B9C7D5"/></linearGradient>
+<linearGradient id="darkcloud" x2="0" y2="1"><stop stop-color="#B9C7D9"/><stop offset="1" stop-color="#788DA8"/></linearGradient>
+<linearGradient id="moon" x2="0" y2="1"><stop stop-color="#FFF3C5"/><stop offset="1" stop-color="#D9C8F2"/></linearGradient>
+<linearGradient id="water" x2="0" y2="1"><stop stop-color="#ADE6FC"/><stop offset="1" stop-color="#55AAE7"/></linearGradient>
+</defs><ellipse cx="32" cy="59" rx="20" ry="1.7" fill="#9AAFC5" opacity=".16"/><g transform="translate(1 2) scale(1.02)"><path d="M13 45a10 10 0 0 1-1-19 15 15 0 0 1 29-2 11 11 0 0 1 5-1 11 11 0 0 1 0 22Z" fill="url(#cloud)" stroke="#A8B9CA" stroke-width="1.1" stroke-linejoin="round"/><path d="M16 26c3-7 12-12 20-7" fill="none" stroke="#FFFFFF" stroke-width="1.6" opacity=".55" stroke-linecap="round"/></g></svg>
